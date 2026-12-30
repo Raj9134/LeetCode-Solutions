@@ -5,8 +5,8 @@
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
 ### 🚀 Performance
-- **Runtime:** 11 ms
-- **Memory:** 30.7 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
